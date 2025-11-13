@@ -1,0 +1,164 @@
+/* === FUNDO E BODY === */
+body {
+  background: linear-gradient(45deg, lime, fuchsia, yellow, cyan);
+  font-family: "Comic Sans MS", cursive;
+  overflow-y: scroll;   /* força a barra de rolagem vertical */
+  overflow-x: hidden;   /* evita rolagem horizontal */
+}
+
+/* === ANIMAÇÃO DE FUNDO === */
+@keyframes fundo {
+  0% {background-position: 0% 50%;}
+  100% {background-position: 100% 50%;}
+}
+
+/* === TÍTULO PRINCIPAL === */
+.titulo {
+  font-size: 50px;
+  color: #ff00ff;
+  text-shadow: 5px 5px 10px black;
+  font-family: 'Impact', sans-serif;
+  animation: girar 3s infinite linear;
+}
+
+/* === ANIMAÇÃO GIRAR === */
+@keyframes girar {
+  0% {transform: rotate(0deg);}
+  100% {transform: rotate(360deg);}
+}
+
+/* === SUBTÍTULO === */
+.subtitulo {
+  font-family: 'Courier New', monospace;
+  color: #00ffff;
+  font-size: 25px;
+  background: black;
+  padding: 10px;
+}
+
+/* === BOTÃO MENU === */
+.menu button {
+  background: linear-gradient(to right, red, purple, orange);
+  color: yellow;
+  border: 5px dotted lime;
+  font-size: 20px;
+  padding: 10px 20px;
+  margin: 10px;
+  animation: piscar 1s infinite;
+}
+
+@keyframes piscar {
+  0%, 100% {opacity: 1;}
+  50% {opacity: 0;}
+}
+
+/* === IMAGEM === */
+.imgCaos {
+  width: 300px;
+  margin: 20px;
+  transform: rotate(10deg);
+  animation: tremer 0.2s infinite;
+}
+
+@keyframes tremer {
+  0% {transform: translate(1px, 1px) rotate(0deg);}
+  25% {transform: translate(-1px, -2px) rotate(1deg);}
+  50% {transform: translate(-3px, 0px) rotate(-1deg);}
+  75% {transform: translate(3px, 2px) rotate(0deg);}
+  100% {transform: translate(1px, -1px) rotate(1deg);}
+}
+
+/* === CARDÁPIO === */
+.cardapio {
+  font-family: 'Papyrus', fantasy;
+  background: repeating-linear-gradient(45deg, lime, red 10px, yellow 20px);
+  margin: 30px;
+  padding: 20px;
+  border: 8px dashed rgb(133, 88, 133);
+  font-size: 22px;
+  max-height: 250px;       /* adiciona limite de altura */
+  overflow-y: auto;        /* ativa scroll interno */
+}
+
+/* === TEXTO === */
+.texto {
+  font-family: 'Times New Roman', serif;
+  background: radial-gradient(circle, orange, pink, rgb(0, 0, 0));
+  color: rgb(172, 95, 95);
+  padding: 20px;
+  margin: 20px;
+  border: 5px groove rgb(151, 150, 150);
+  font-size: 18px;
+}
+
+/* === RODAPÉ === */
+.rodape {
+  background: rgb(0, 0, 0);
+  color: rgb(243, 15, 15);
+  font-family: 'Impact', sans-serif;
+  padding: 15px;
+  border-top: 5px solid rgb(17, 110, 37);
+}
+
+/* === FORMULÁRIO === */
+form {
+  position: absolute;
+  top: 200px;
+  left: 50px;
+  border: 5px dotted purple;
+  padding: 20px;
+  background-color: rgba(255,255,255,0.6);
+  transform: rotate(2deg);
+}
+
+label, input, select, button {
+  display: block;
+  margin: 10px;
+}
+
+button {
+  background: linear-gradient(to right, red, blue);
+  border: 3px dashed green;
+  animation: rodando 2s infinite linear;
+}
+
+@keyframes rodando {
+  to { transform: rotate(360deg); }
+}
+
+/* === POPUP === */
+.popup {
+  background: yellow;
+  color: red;
+  font-size: 20px;
+  width: 100%;
+  animation: pisca 0.3s infinite;
+}
+
+/* === ANÚNCIOS FIXOS === */
+#anuncios {
+  position: fixed;
+  bottom: 0;
+  background: hotpink;
+}
+
+/* === SCROLLBAR PERSONALIZADA === */
+::-webkit-scrollbar {
+  width: 14px;
+}
+
+::-webkit-scrollbar-track {
+  background: black;
+  border: 2px solid lime;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(45deg, lime, magenta);
+  border-radius: 6px;
+  border: 2px solid yellow;
+  animation: piscar 1s infinite;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(45deg, cyan, red);
+}
